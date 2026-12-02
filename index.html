@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gram Bangla – Shop from Nature</title>
+<style>
+:root{--bg:#f7f9f2;--card:#fff;--ink:#1d2b1a;--mute:#5d6b58;--g:#2f7d32;--g2:#a5d6a7;--acc:#e8a317;--line:#dfe6d6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121a11;--card:#1b261a;--ink:#e8f0e4;--mute:#a3b39e;--g:#66bb6a;--g2:#2e5a31;--line:#2a3a28}}
+:root[data-theme="dark"]{--bg:#121a11;--card:#1b261a;--ink:#e8f0e4;--mute:#a3b39e;--g:#66bb6a;--g2:#2e5a31;--line:#2a3a28}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,"Noto Sans Bengali",sans-serif}
+a{color:inherit;text-decoration:none}.w{max-width:1100px;margin:auto;padding:0 18px}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:14px;height:60px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;color:var(--g);font-size:20px}
+.nav nav{display:flex;gap:16px;margin-left:auto;font-size:14px}
+.nav input{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:20px;padding:7px 14px;width:170px}
+.btn{background:var(--g);color:#fff;border:0;border-radius:20px;padding:8px 18px;font-weight:600;cursor:pointer}
+.btn.o{background:none;color:var(--g);border:1px solid var(--g)}
+.hero{background:linear-gradient(135deg,var(--g2),var(--bg));padding:48px 0 30px}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+.hero h1{font-size:clamp(30px,5vw,50px);line-height:1.15;margin:0 0 10px}
+.hero p{color:var(--mute);max-width:440px}
+.scene{perspective:900px;height:260px;display:flex;justify-content:center;align-items:center}
+.ring{position:relative;width:150px;height:190px;transform-style:preserve-3d;animation:spin 18s linear infinite}
+.scene:hover .ring{animation-play-state:paused}
+.ring div{position:absolute;inset:0;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:56px;color:#fff;box-shadow:0 8px 24px #0003;backface-visibility:hidden}
+.ring small{font-size:13px;font-weight:600;margin-top:6px}
+.ring div:nth-child(1){transform:rotateY(0) translateZ(230px);background:linear-gradient(#f9a825,#ef6c00)}
+.ring div:nth-child(2){transform:rotateY(72deg) translateZ(230px);background:linear-gradient(#66bb6a,#2e7d32)}
+.ring div:nth-child(3){transform:rotateY(144deg) translateZ(230px);background:linear-gradient(#ffb300,#8d6e63)}
+.ring div:nth-child(4){transform:rotateY(216deg) translateZ(230px);background:linear-gradient(#9ccc65,#558b2f)}
+.ring div:nth-child(5){transform:rotateY(288deg) translateZ(230px);background:linear-gradient(#a1887f,#4e342e)}
+@keyframes spin{to{transform:rotateY(-360deg)}}
+section{padding:46px 0}h2{font-size:28px;margin:0 0 6px}.sub{color:var(--mute);margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.pic{height:130px;display:flex;align-items:center;justify-content:center;font-size:58px}
+.body{padding:14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.body h3{margin:0;font-size:17px}.body p{margin:0;font-size:14px;color:var(--mute)}
+.ing{font-size:12.5px;border-top:1px dashed var(--line);padding-top:6px}
+.price{margin-top:auto;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.now{font-size:20px;font-weight:800;color:var(--g)}.old{text-decoration:line-through;color:var(--mute);font-size:14px}
+.tag{background:var(--acc);color:#222;border-radius:10px;padding:1px 8px;font-size:12px;font-weight:700}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.notice{border-left:5px solid var(--acc)}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:14px}
+.feat div{background:var(--bg);border-radius:12px;padding:12px;text-align:center;font-size:14px}
+footer{background:#1b3a1d;color:#e8f0e4;padding:36px 0 24px}
+footer .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+footer h4{margin:0 0 8px}footer a{text-decoration:underline}
+.soc{display:flex;gap:10px}.soc a{width:38px;height:38px;border-radius:50%;background:#fff2;display:flex;align-items:center;justify-content:center}
+.soc svg{width:19px;height:19px;fill:#fff}
+dialog{border:0;border-radius:16px;padding:22px;background:var(--card);color:var(--ink);width:min(340px,92vw)}
+dialog input{width:100%;margin:6px 0 10px;padding:9px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+@media(max-width:760px){.hero .w,.two{grid-template-columns:1fr}.nav nav{display:none}.nav input{width:auto;flex:1;margin-left:auto}.ring div{transform-origin:center}.scene{transform:scale(.8)}}
+</style>
+</head>
+<body>
+<header><div class="w nav">
+<a class="logo" href="#top"><svg width="30" height="30" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="#2f7d32"/><path d="M9 22c0-8 6-12 15-12 0 9-5 15-13 14M9 22l9-8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>Gram Bangla</a>
+<nav><a href="#products">Products</a><a href="#about">About</a><a href="#rules">Regulations</a><a href="#contact">Contact</a></nav>
+<input id="q" type="search" placeholder="Search products… খুঁজুন" aria-label="Search products">
+<button class="btn" onclick="document.getElementById('lg').showModal()">Login</button>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="w">
+<div><span class="tag">100% Natural · প্রাকৃতিক</span>
+<h1>Shop from Nature</h1>
+<p>Gram Bangla brings pure, village-sourced natural health products to every home in Bangladesh – honest ingredients, fair prices, premium quality.</p>
+<p><a class="btn" href="#products">Shop now</a> <a class="btn o" href="#contact">Contact us</a></p></div>
+<div class="scene" aria-label="Featured products"><div class="ring">
+<div>🍯<small>Sundarban Honey</small></div><div>🌿<small>Tulsi Tea</small></div><div>🥥<small>Coconut Oil</small></div><div>🫚<small>Black Seed Oil</small></div><div>🌰<small>Mustard Oil</small></div></div></div>
+</div></div>
+
+<section id="products"><div class="w">
+<h2>Our Products</h2><p class="sub">Prices in Bangladeshi Taka (৳). Regular price shown struck through beside today’s discount price.</p>
+<div class="grid" id="list"></div>
+<p id="none" class="sub" hidden>No products match your search.</p>
+</div></section>
+
+<section id="about" style="background:var(--card)"><div class="w">
+<h2>Company Overview</h2>
+<div class="two"><div>
+<p><b>Gram Bangla</b> is a natural health product company based at Gopalpur Bazar, Alfadanga, Faridpur. We work directly with local farmers and village producers to bring chemical-free honey, oils, herbs and teas to customers across Bangladesh.</p>
+<p>Our promise is simple: <i>shop from nature</i>. Every product is sourced responsibly, packed hygienically and labelled clearly, so you know exactly what you are giving your family.</p></div>
+<div class="feat"><div>🌱<br><b>Pure sourcing</b><br>Direct from farmers</div><div>✅<br><b>Premium quality</b><br>Batch checked</div><div>🚚<br><b>Home delivery</b><br>Across Bangladesh</div><div>💬<br><b>Good support</b><br>Call, mail or chat</div></div></div>
+</div></section>
+
+<section id="rules"><div class="w"><div class="box notice">
+<h2>Regulatory Notice</h2>
+<p><b>Effective 1 December 2026</b>, amendments to the Natural Health Products Regulations apply. Gram Bangla is updating its labels and records to follow them, including clear disclosure of ingredients (shown on every product above), accurate product claims and traceable batch information.</p>
+<p class="sub" style="margin:0">Natural health products support wellbeing and are not a substitute for medical treatment. Consult a doctor if you are pregnant, ill or on medication.</p>
+</div></div></section>
+</main>
+
+<footer id="contact"><div class="w">
+<div><h4>Gram Bangla</h4><p>Natural health products in Bangladesh.<br>Shop from nature.</p></div>
+<div><h4>Contact</h4><p>✉ <a href="mailto:grambangla@gmail.com">grambangla@gmail.com</a><br>☎ <a href="tel:019243764227">019243764227</a><br>📍 Gopalpur Bazar, Alfadanga, Kamargram, Faridpur</p></div>
+<div><h4>Follow us</h4><div class="soc">
+<a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.5-3.3h-3.2V8.6c0-.9.4-1.7 1.8-1.7h1.5V4.1S15.5 4 14.3 4C11.8 4 10.2 5.5 10.2 8.3v2.4H7.5V14h2.7v8z"/></svg></a>
+<a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.5 9h3.4v11H4.5zM6.2 3.6a2 2 0 110 4 2 2 0 010-4zM10 9h3.2v1.5c.5-.9 1.7-1.8 3.4-1.8 3.5 0 4.1 2.300 4.100 5.300V20h-3.400v-5.200c0-1.200 0-2.800-1.700-2.800s-2 1.300-2 2.700V20H10z"/></svg></a>
+<a href="#" aria-label="Twitter / X"><svg viewBox="0 0 24 24"><path d="M17.800 3h3l-6.500 7.500L22 21h-6l-4.700-6.100L5.900 21h-3l7-8L2.500 3h6.100l4.200 5.600zm-1 16.200h1.700L7.700 4.700H5.900z"/></svg></a></div></div>
+</div>
+<div class="w" style="display:block;margin-top:18px;font-size:13px;opacity:.7">© 2026 Gram Bangla. All rights reserved.</div></footer>
+
+<dialog id="lg"><h3 style="margin-top:0">Login · লগইন</h3>
+<label>Email or phone<input type="text"></label><label>Password<input type="password"></label>
+<button class="btn" onclick="document.getElementById('lg').close()">Sign in</button>
+<button class="btn o" onclick="document.getElementById('lg').close()">Close</button></dialog>
+
+<script>
+var P=[
+["🍯","Sundarban Honey","Raw, unfiltered forest honey with a rich floral taste. Great for tea, immunity and everyday sweetness.","100% raw honey. No added sugar.","500g",1100,850,"#ffe0a3"],
+["🌿","Tulsi Herbal Tea","Soothing holy-basil leaves, sun-dried by hand. Calming and refreshing.","Tulsi leaves, lemongrass.","100g",350,280,"#c8e6c9"],
+["🥥","Cold-Pressed Coconut Oil","Pure coconut oil for hair, skin and cooking. Light aroma, silky finish.","Coconut (100%).","500ml",650,520,"#e0f2f1"],
+["🫚","Black Seed Oil (Kalojira)","Traditional kalojira oil, cold-pressed in small batches for daily wellness.","Nigella sativa seed oil (100%).","250ml",900,720,"#d7ccc8"],
+["🌰","Kachi Ghani Mustard Oil","Traditionally pressed mustard oil with a strong, authentic village flavour.","Mustard seed (100%).","1L",420,360,"#fff59d"],
+["🌾","Organic Brown Rice","Unpolished, fibre-rich rice grown without chemical fertiliser.","Whole-grain rice (100%).","2kg",260,220,"#f0e6d2"]];
+var L=document.getElementById('list');
+L.innerHTML=P.map(function(p){var off=Math.round((1-p[6]/p[5])*100);
+return '<article class="card" data-t="'+(p[1]+' '+p[2]).toLowerCase()+'"><div class="pic" style="background:'+p[7]+'">'+p[0]+'</div><div class="body"><h3>'+p[1]+' <small style="font-weight:400;color:var(--mute)">· '+p[4]+'</small></h3><p>'+p[2]+'</p><div class="ing"><b>Ingredients:</b> '+p[3]+'</div><div class="price"><span class="now">৳'+p[6]+'</span><span class="old">৳'+p[5]+'</span><span class="tag">-'+off+'%</span></div><button class="btn" style="margin-top:6px">Order now</button></div></article>'}).join('');
+document.getElementById('q').addEventListener('input',function(e){var v=e.target.value.toLowerCase(),n=0;
+L.querySelectorAll('.card').forEach(function(c){var m=c.dataset.t.indexOf(v)>-1;c.hidden=!m;if(m)n++});
+document.getElementById('none').hidden=n>0;if(v)location.hash='products'});
+</script>
+</body>
+</html>
